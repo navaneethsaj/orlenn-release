@@ -12,8 +12,9 @@ Install links in the app resolve to:
 
 ## How releases are published
 
-1. In the **private** Orlenn repo, push a version tag: `git tag v0.1.0 && git push origin v0.1.0`
-2. The **Desktop release** workflow builds macOS / Windows / Linux artifacts and creates a release **in this repository** with the same tag.
+1. In the **private** Orlenn repo, push or merge to **`master`**.
+2. **Desktop release** starts automatically; after you **approve** (`desktop-release` environment), CI builds installers and creates a release **here** with tag `vMAJOR.MINOR.PATCH`.
+3. **MAJOR.MINOR** comes from `web/package.json`; **PATCH** is the next free number for that train on this repo (e.g. `0.0.1`, `0.0.2`).
 
 ### One-time setup (private `orlenn` repo)
 
